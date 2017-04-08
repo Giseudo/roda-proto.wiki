@@ -5,12 +5,6 @@
   * Pawn: Transform + Sprite + Agent
     * PlayerPawn
     * AIPawn
-  * Static: Transform + Sprite
-    * Particle: Transform
-    * FogParticle
-    * FireParticle
-    * WindParticle
-    * SnowParticle
   * Controller
     * PlayerController: PlayerPawn
     * AIController: AIPawn
@@ -22,19 +16,14 @@
   * Agent
   * Rigidbody
   * Collider
-  * BoxCollider
-  * SphereCollider
-  * PolygonCollider
-  * Proccess
-    * DelayProccess
+    * BoxCollider
+    * SphereCollider
+    * PolygonCollider
   * Controller
     * PlayerController
     * AIController
-  * State
-  * Animator: Animations
+  * Animator
 * System
   * DrawSystem: Transform, Sprite
   * AnimationSystem: Sprite, Animator
   * MovementSystem: Controller
-  * ProcessSystem: Process
-  * StateSystem: State
