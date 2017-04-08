@@ -1,6 +1,6 @@
 * Event Bus
 * Entity
- * Actor: Transform
+  * Actor: Transform
  * Pawn: Transform + Sprite + Agent
   * Player: Transform + Sprite + Agent
   * AI: Transform + Sprite + Agent
