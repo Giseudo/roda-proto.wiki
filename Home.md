@@ -1,14 +1,13 @@
 * Event Bus
 * Entity
   * Actor: Transform
-  * Camera: Transform + Viewport + Pawn
-  * Pawn: Transform + Sprite + Agent
-    * PlayerPawn
-    * AIPawn
+    * Camera: Transform + Viewport + Pawn
+    * Pawn: Transform + Sprite + Agent
+      * PlayerPawn
+      * AIPawn
   * Controller
     * PlayerController: PlayerPawn
     * AIController: AIPawn
-    * Animation: Animator
 * Component
   * Transform
   * Sprite
